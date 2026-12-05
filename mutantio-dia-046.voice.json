@@ -1,0 +1,52 @@
+[
+ {
+  "start": 4.75,
+  "persona": "narrador",
+  "text": "Evolução no ar: Isca Biológica! A torcida vai à loucura!"
+ },
+ {
+  "start": 8.18,
+  "persona": "zoeiro",
+  "text": "Célula dourada! Vou vender e ficar rico!"
+ },
+ {
+  "start": 11.64,
+  "persona": "tagarela",
+  "text": "Chuvaaa! Corre todo mundo, eu chego primeiro!"
+ },
+ {
+  "start": 15.03,
+  "persona": "zoeiro",
+  "text": "Fuffy, conta a fofoca toda!"
+ },
+ {
+  "start": 16.67,
+  "persona": "bolado",
+  "text": "Peguei Gel Regenerativo. Corram."
+ },
+ {
+  "start": 18.57,
+  "persona": "tagarela",
+  "text": "Sapão, para que eu rio e morro!"
+ },
+ {
+  "start": 21.03,
+  "persona": "zoeiro",
+  "text": "Alguém mais tá com fome ou é só eu?"
+ },
+ {
+  "start": 22.86,
+  "persona": "bolado",
+  "text": "Sai da minha arena, Mixomiceto!"
+ },
+ {
+  "start": 24.64,
+  "persona": "tagarela",
+  "text": "Ganhei Pele Escorregadia! Combinou comigo, né? Fala que combinou!"
+ },
+ {
+  "start": 28.1,
+  "persona": "bolado",
+  "text": "Fala menos, Fuffy!"
+ }
+]
